@@ -72,7 +72,9 @@ We can't say the habits cause the feeling. The survey caught each person once. F
 
 Two checks also made the association smaller. Adding how hard it is to cover monthly bills cut it by about 25%. Adding general life satisfaction cut it by about 38%. It stayed clearly positive in both. A generally upbeat outlook may explain some of what we see.
 
-The measures are short (two statements, one statement, one question), all self-reported, and from 2016.
+Some of what we held constant, such as savings, may partly come from earlier self-discipline. So our estimate describes people in similar circumstances today. It may leave out part of the longer story.
+
+The measures are short (two statements, one statement, one question) and all self-reported. The data are from 2016, so the pattern may have changed since then.
 
 About 3 percent of people skipped one of these questions. They were poorer and more often people of color. Filling in their answers statistically didn't change the result, but the findings may describe them less well.
 
@@ -82,10 +84,10 @@ Money still did most of the work. Discipline can't stand in for enough of it.
 
 For people who teach or advise on money, the useful signal is specific. Resisting the next purchase didn't show a clear link. The habit of working steadily toward something further out did.
 
-That is a habit people can practice, alongside the resources they need.
+Whether building that habit would make someone feel more secure is a question this survey can't answer.
 
 ## The next question
 
 Does a change in goal persistence come before a change in how secure people feel? Answering that takes the same people followed over time, and a fuller self-control measure. That is a study worth doing.
 
-*Data, code, design, and every analytical decision: github.com/household-finance-lab/project-04*
+*Observational analysis of cross-sectional survey data. Not peer reviewed. Data, code, design, and every analytical decision: github.com/household-finance-lab/project-04*
