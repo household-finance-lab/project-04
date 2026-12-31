@@ -72,7 +72,7 @@ We can't say the habits cause the feeling. The survey caught each person once. F
 
 Two checks also made the association smaller. Adding how hard it is to cover monthly bills cut it by about 25%. Adding general life satisfaction cut it by about 38%. It stayed clearly positive in both. A generally upbeat outlook may explain some of what we see.
 
-Some of what we held constant, such as savings, may partly come from earlier self-discipline. So our estimate describes people in similar circumstances today. It may leave out part of the longer story.
+Some of what we held constant, such as savings, may partly come from earlier self-discipline. So our estimate compares people whose circumstances were similar when they took the survey. It may leave out part of the longer story.
 
 The measures are short (two statements, one statement, one question) and all self-reported. The data are from 2016, so the pattern may have changed since then.
 
