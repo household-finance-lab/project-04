@@ -70,7 +70,7 @@ We can say that, among people with similar money, decision habits carry real inf
 
 We can't say the habits cause the feeling. The survey caught each person once. Feeling secure might make it easier to stick to long-term goals, as much as the other way round.
 
-Two checks also cut the association roughly in half: adding how hard it is to cover monthly bills, and adding general life satisfaction. It stayed clearly positive in both. A generally upbeat outlook may explain some of what we see.
+Two checks also made the association smaller. Adding how hard it is to cover monthly bills cut it by about 25%. Adding general life satisfaction cut it by about 38%. It stayed clearly positive in both. A generally upbeat outlook may explain some of what we see.
 
 The measures are short (two statements, one statement, one question), all self-reported, and from 2016.
 
