@@ -166,7 +166,7 @@ The gain was somewhat larger for adults 62 and older (about +0.035 in R²) than 
 3. **One self-discipline item carries the association.** Entered separately, "I am able to work diligently toward long-term goals" is associated with 2.86 points (95% CI 2.36 to 3.36); "I am good at resisting temptation" is associated with 0.38 points, and its confidence interval includes zero (−0.10 to 0.86).
 4. **Impulsivity is tied to present well-being only.** Consistent with Netemeyer et al. (2018).
 5. **Self-discipline has a larger association with future well-being than with present well-being** (0.30 versus 0.21 standard deviations; the difference is significant, p < .001). E1 expected the reverse; this expectation failed.
-6. **Two checks halve the association.** Adding difficulty covering bills or life satisfaction reduces self-discipline to about 2 points; it remains clearly positive.
+6. **Two checks shrink the association.** Adding difficulty covering bills lowers self-discipline from 3.15 to 2.37 points (about 25%). Adding life satisfaction lowers it to 1.96 points (about 38%). It remains clearly positive in both.
 7. **Planning horizon rises in two steps.** Well-being is higher from the next few months to the next year, flat to the next few years, and higher again at 5 to 10 years.
 8. **Imputing refused items changes nothing material** (3.19 versus 3.15), but the excluded respondents are poorer and more often non-White, so these findings may describe them less well.
 

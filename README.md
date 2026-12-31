@@ -26,7 +26,7 @@ A little. Among U.S. adults in similar reported financial circumstances, each sc
 - **H1, H2, H3 supported.** Among adults in similar reported circumstances, those with more self-discipline, less impulsivity, and longer planning horizons report higher financial well-being. The three measures add 0.030 to weighted R² (joint test F(6, 6388) = 40.2, p < .001).
 - **One self-discipline item carries the association.** "I am able to work diligently toward long-term goals": 2.86 points (95% CI 2.36 to 3.36). "I am good at resisting temptation": 0.38 points (95% CI −0.10 to 0.86).
 - **Planning horizon rises in two steps,** from the next few months to the next year, and again at 5 to 10 years, with flat stretches between.
-- **Two checks roughly halve the association.** Adding difficulty covering bills or life satisfaction reduces self-discipline to about 2 points; it remains clearly positive.
+- **Two checks shrink the association.** Adding difficulty covering bills lowers self-discipline from 3.15 to 2.37 points (about 25%). Adding life satisfaction lowers it to 1.96 points (about 38%). It remains clearly positive in both.
 
 ## What changed along the way
 
@@ -68,6 +68,8 @@ python code/03_predict.py --input data/p04_analytic.csv --output-dir output   # 
 
 - **Lena Gan, PhD, CFP®, CIMA®**: inference (Stata)
 - **Sara Kay** ([sarakay.me](https://sarakay.me)): prediction (Python)
+
+AI tools assisted with the analysis. The research questions, design, interpretation and decisions are the authors' own. The authors ran all code and verified all results.
 
 ## Tell us we're wrong
 
